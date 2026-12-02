@@ -25,6 +25,25 @@ browser-based tools, basic site pages, privacy messaging, and deployment.
 - [x] Add simple header/footer
 - [x] Add navigation
 
+### 🔧 Development Environment & Maintenance
+
+- [x] Update `.gitignore` for JetBrains IntelliJ IDEA
+- [x] Update Node.js requirement to 26.x
+- [x] Update Next.js dependencies
+- [x] Update React and React DOM
+- [x] Update ESLint and Next.js ESLint configuration
+- [x] Add static production preview using `serve`
+- [x] Resolve reported dependency security vulnerabilities
+- [x] Verify zero reported vulnerabilities with `npm audit`
+- [x] Verify ESLint passes after dependency updates
+- [x] Verify production build after dependency updates
+- [x] Test local static production preview
+- [x] Update README requirements
+- [x] Update CHANGELOG with maintenance changes
+- [ ] Commit and push maintenance changes
+- [ ] Verify DigitalOcean deployment after updates
+- [ ] Verify live website after deployment
+
 ### 🧰 Tools
 
 #### Image Ratio Calculator
@@ -90,6 +109,12 @@ browser-based tools, basic site pages, privacy messaging, and deployment.
 - [ ] Test keyboard navigation
 - [ ] Check basic accessibility
 - [ ] Check privacy/about pages
+- [ ] Run final dependency security audit
+- [ ] Run final production build
+- [ ] Review Git history for accidentally committed secrets
+- [ ] Make GitHub repository public
+- [ ] Restore public GitHub links
+- [ ] Restore GitHub support information in Privacy Policy
 - [ ] Update README
 - [ ] Update CHANGELOG
 - [ ] Tag MVP 1 release

@@ -6,11 +6,11 @@
     "scripts": {
         "dev": "next dev",
         "build": "next build",
-        "start": "next start",
+        "start": "serve out",
         "lint": "eslint ."
     },
     "engines": {
-        "node": "25.x"
+        "node": "26.x"
     },
     "repository": {
         "type": "git",
@@ -28,14 +28,15 @@
     "bugs": {
         "url": "https://github.com/jennifert/utility-toolbox/issues"
     },
-    "homepage": "https://github.com/jennifert/utility-toolbox#readme",
+    "homepage": "https://utility-toolbox.ca/",
     "dependencies": {
-        "next": "^16.2.4",
-        "react": "^19.2.5",
-        "react-dom": "^19.2.5"
+        "next": "^16.5.0",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1"
     },
     "devDependencies": {
-        "eslint": "^9.39.4",
-        "eslint-config-next": "^16.2.4"
+        "eslint": "^9.39.5",
+        "eslint-config-next": "^16.5.0",
+        "serve": "^14.2.8"
     }
 }

@@ -24,6 +24,7 @@ This project uses a simple changelog format with the following sections when nee
 - MIT license
 - `robots.txt` and `humans.txt`
 - Static container deployment for initial testing
+- Static production preview support using `serve`
 
 #### Image Ratio Calculator
 
@@ -53,3 +54,15 @@ This project uses a simple changelog format with the following sections when nee
 - Updated project documentation to reflect implemented tools
 - Updated Privacy Policy to document local processing for the Image Ratio Calculator and Mailto Encoder
 - Clarified current and planned browser storage and local image handling
+- Updated Node.js requirement to 26.x
+- Updated Next.js to 16.5.0
+- Updated React and React DOM to 19.3.1
+- Updated ESLint to 9.39.5
+- Updated Next.js ESLint configuration to 16.5.0
+- Updated `.gitignore` for JetBrains IntelliJ IDEA
+
+### Fixed
+
+- Corrected static export routing using `trailingSlash: true`
+- Corrected production start command for Next.js static export
+- Resolved 19 reported dependency security vulnerabilities through dependency updates

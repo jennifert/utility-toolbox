@@ -46,8 +46,8 @@ releases.
 
 ## Requirements
 
--   Node.js: \>=20.9.0
--   npm: recent version recommended
+- Node.js: 26.x
+- npm: 11.x recommended
 
 ## Version Information
 
@@ -60,13 +60,13 @@ releases.
 
 This project currently uses:
 
--   **Next.js** for routing and static page generation
--   **React** for components and interactive tools
--   **Pico CSS (classless)** for base styling
--   **Custom CSS** in `styles/style.css` for layout and site-specific
-    tweaks
--   **Plain JavaScript pages** for a lightweight setup
--   **ESLint** for linting
+- **Next.js** for routing and static page generation
+- **React** for components and interactive tools
+- **Pico CSS (classless)** for base styling
+- **Custom CSS** in `styles/style.css` for layout and site-specific tweaks
+- **Plain JavaScript pages** for a lightweight setup
+- **ESLint** for linting
+- **Serve** for local static production previews
 
 The styling approach focuses on:
 
@@ -119,11 +119,13 @@ rather than adding unnecessary complexity.
     npm run build
     ```
 
-5.  Start the production server locally:
+5.  Preview the static production build locally:
 
     ``` bash
     npm run start
     ```
+
+    This serves the generated `out/` directory using `serve`.
 
 ## Linting
 
@@ -233,19 +235,17 @@ convenience.
 
 ## Deployment Notes
 
-This site is intended to be deployed as a simple Next.js project, with
-static-friendly configuration where practical.
+Utility Toolbox is deployed as a statically exported Next.js website using DigitalOcean App Platform.
 
-Deployment target:
+- Hosting: DigitalOcean App Platform
+- Domain: https://utility-toolbox.ca/
+- Build command: `npm run build`
+- Static output directory: `out/`
+- Automatic deployment from GitHub commits
 
--   **DigitalOcean**
+The project uses `output: 'export'` and `trailingSlash: true` in `next.config.mjs` to support static hosting and route handling.
 
-As the project grows, deployment notes may be expanded to document:
-
--   static export behavior
--   cache/header considerations
--   domain setup
--   release workflow
+To preview the production build locally:
 
 ## Project Notes
 
