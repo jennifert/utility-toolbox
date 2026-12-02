@@ -40,9 +40,9 @@ browser-based tools, basic site pages, privacy messaging, and deployment.
 - [x] Test local static production preview
 - [x] Update README requirements
 - [x] Update CHANGELOG with maintenance changes
-- [ ] Commit and push maintenance changes
-- [ ] Verify DigitalOcean deployment after updates
-- [ ] Verify live website after deployment
+- [x] Commit and push maintenance changes
+- [x] Verify DigitalOcean deployment after updates
+- [x] Verify live website after deployment
 
 ### 🧰 Tools
 
