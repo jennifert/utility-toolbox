@@ -1,17 +1,52 @@
 /* TEAM */
 Developer: Jennifer Tesolin
 Contact: me@jenntesolin.com
+Website: https://jenntesolin.com/
 GitHub: https://github.com/jennifert
 
 /* SITE */
-Last update: 2026-04-20
+Name: Utility Toolbox
+Tagline: Small tools you can trust.
+Website: https://utility-toolbox.ca/
+Last update: 2026-12-02
 Language: English (Canada)
 DocType: HTML5
+License: MIT
+Version: 0.1.0 (MVP 1 - In Development)
+
+/* TECHNOLOGY */
 Standards: HTML5, CSS, JavaScript (ES6+)
-Components: Next.js 16.x, React 19.x, MDX, Pico CSS, ESLint
-Build Tools: Node.js, Webpack (via Next)
-Static Output: next export
+Framework: Next.js 16.x
+UI Library: React 19.x
+Styling: Pico CSS 2.x, Custom CSS
+Runtime: Node.js 26.x
+Package Manager: npm 11.x
+Bundler: Turbopack
+Linting: ESLint 9.x
+Build Command: npm run build
+Static Output: out/
+Local Production Preview: serve
+
+/* HOSTING & DEPLOYMENT */
+Hosting: DigitalOcean App Platform
+Deployment: Automatic deployment from GitHub
+Architecture: Static website
+Version Control: Git
 
 /* DESIGN & TOOLS */
-Editor: VS Codium
+Editor: JetBrains IntelliJ IDEA
+Design: Lightweight, responsive, accessible
 Icons: Currently text-based
+
+/* PRIVACY */
+No advertisements.
+No visitor tracking.
+No user accounts.
+Local-first processing.
+No unnecessary server-side processing.
+
+/* PHILOSOPHY */
+Small, practical browser-based utilities.
+Keep things simple.
+Respect user privacy.
+Avoid unnecessary dependencies.
